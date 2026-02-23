@@ -1,0 +1,26 @@
+# dependencies
+**/node_modules/
+
+# builds
+**/dist/
+**/build/
+
+# env files
+**/.env
+**/.env.*
+
+# logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# sqlite db files
+server/db/*.sqlite3
+server/db/*.sqlite3-*
+
